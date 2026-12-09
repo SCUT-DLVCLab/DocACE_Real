@@ -2,6 +2,16 @@
 
 DocACE_Real is a benchmark for document appearance enhancement under mixed degradations.
 
+## Dataset examples
+
+Input (left) and GT (right).
+
+![Case004 Input and GT](assets/DocACE_Real_Case004.png)
+
+![Case008 Input and GT](assets/DocACE_Real_Case008.png)
+
+![Case028 Input and GT](assets/DocACE_Real_Case028.png)
+
 ## Dataset
 
 [Hugging Face](https://huggingface.co/datasets/Zihan-Huang/DocACE_Real)
